@@ -15,12 +15,12 @@ const products = [
     category: "Silk Sarees",
     price: 2499,
     oldPrice: 2999,
-    color: "Ruby Red",
+    color: "pink cream",
     tag: "Bestseller",
-    tone: "ruby",
+    tone: "cream",
     fabric: "Pure silk",
     work: "Traditional zari",
-    image: "/saree1.jpg"
+    image: "/saree_1.jpg"
   },
   {
     id: 2,
@@ -28,12 +28,12 @@ const products = [
     category: "Banarasi",
     price: 2199,
     oldPrice: 2499,
-    color: "peach pink",
+    color: "cream blue",
     tag: "New arrival",
-    tone: "pink",
+    tone: "cream",
     fabric: "Art silk",
     work: "Gold zari weave",
-    image: "/saree_2.jpg"
+    image: "/saree2.jpg"
   },
   {
     id: 3,
@@ -41,12 +41,12 @@ const products = [
     category: "Cotton Sarees",
     price: 2299,
     oldPrice: 2499,
-    color: "Mustard Gold",
+    color: "lavender",
     tag: "Everyday elegance",
-    tone: "gold",
+    tone: "lavender",
     fabric: "Cotton",
     work: "Woven border",
-    image: "/saree_3.png"
+    image: "/saree3.jpg"
   },
   {
     id: 4,
@@ -111,7 +111,7 @@ const products = [
     tone: "pink",
     fabric: "Chiffon",
     work: "Floral embroidery",
-    image: "/saree_4.png"
+    image: "/saree4.jpg"
   }
 ];
 
@@ -360,7 +360,7 @@ function App() {
           <div className="hero-art">
             <div className="hero-frame">
               <img
-                src="/saree1.jpg"
+                src="/saree_1.jpg"
                 alt="Sri Vakulamatha Silks saree collection"
               />
 
