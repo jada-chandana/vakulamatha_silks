@@ -317,6 +317,11 @@ function App() {
 
         </div>
       </header>
+      <div className="founder-banner">
+  <span>FOUNDED BY</span>
+  <strong>Daggubati Mallikarjuna</strong>
+  <small>Sri Vakulamatha Silks</small>
+</div>
 
       <main>
 
@@ -612,7 +617,11 @@ function App() {
             <a href="#collections" className="btn btn-outline">
               Discover our sarees <ArrowRight size={16} />
             </a>
-
+<div className="founder-info">
+  
+  <h3>Daggubati Mallikarjuna</h3>
+  <p>Sri Vakulamatha Silks</p>
+</div>
           </div>
 
         </section>

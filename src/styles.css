@@ -70,7 +70,31 @@ select {
     z-index: 20;
     border-bottom: 1px solid #eee5d8
 }
+.founder-banner {
+  background: #4b080f;
+  color: #fff3df;
+  text-align: center;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
 
+.founder-banner span {
+  color: #d8b65e;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.founder-banner strong {
+  font-family: Georgia, serif;
+  font-size: 20px;
+}
+
+.founder-banner small {
+  color: #e8d5b0;
+  font-size: 11px;
+}
 .brand {
     display: flex;
     align-items: center;
@@ -1298,7 +1322,29 @@ p {
   object-position: center;
   background: #4b080f;
 }
+.founder-info {
+  margin-top: 28px;
+  border-top: 1px solid #c9a45c;
+  padding-top: 18px;
+}
 
+.founder-info span {
+  color: #d8b65e;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.founder-info h3 {
+  color: #fff3df;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  margin: 8px 0;
+}
+
+.founder-info p {
+  color: #d8b65e;
+  font-size: 12px;
+}
     .heritage-copy {
         padding: 50px 8%
     }
