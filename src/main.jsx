@@ -33,7 +33,7 @@ const products = [
     tone: "cream",
     fabric: "Art silk",
     work: "Gold zari weave",
-    image: "/saree2.jpg"
+    image: "/saree4.jpg"
   },
   {
     id: 3,
@@ -46,7 +46,7 @@ const products = [
     tone: "lavender",
     fabric: "Cotton",
     work: "Woven border",
-    image: "/saree3.jpg"
+    image: "/saree_3.png"
   },
   {
     id: 4,
@@ -59,7 +59,7 @@ const products = [
     tone: "violet",
     fabric: "Silk blend",
     work: "Temple zari border",
-    image: "/saree_8.jpg"
+    image: "/saree_6.webp"
   },
   {
     id: 5,
@@ -72,7 +72,7 @@ const products = [
     tone: "blue",
     fabric: "Georgette",
     work: "Embroidered motifs",
-    image: "/saree_6.jpg"
+    image: "/saree_9.webp"
   },
   {
     id: 6,
@@ -98,7 +98,7 @@ const products = [
     tone: "maroon",
     fabric: "Silk cotton",
     work: "Checks and zari",
-    image: "/saree_7.jpg"
+    image: "/saree_11.jpg"
   },
   {
     id: 8,
@@ -111,7 +111,7 @@ const products = [
     tone: "pink",
     fabric: "Chiffon",
     work: "Floral embroidery",
-    image: "/saree4.jpg"
+    image: "/saree2.jpg"
   }
 ];
 
@@ -586,7 +586,7 @@ function App() {
 
           <div className="heritage-image">
             <img
-              src="/saree_4.png"
+              src="/saree_10.webp"
               alt="Sri Vakulamatha Silks traditional saree"
               loading="lazy"
             />
