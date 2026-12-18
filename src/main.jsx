@@ -620,7 +620,7 @@ function App() {
 <div className="founder-info">
   
   <h3>Daggubati Venkateswarlu</h3>
-  <p>Sri Vakulamatha Silks</p>
+  <p className="brand-signature">Sri Vakulamatha Silks</p>
 </div>
           </div>
 

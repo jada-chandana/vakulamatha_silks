@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
 :root {
     --maroon: #650b16;
     --deep: #39050c;
@@ -58,6 +59,7 @@ select {
     letter-spacing: 1px
 }
 
+
 .header {
     height: 88px;
     padding: 0 6.5%;
@@ -95,6 +97,7 @@ select {
   color: #e8d5b0;
   font-size: 11px;
 }
+
 .brand {
     display: flex;
     align-items: center;
@@ -1322,11 +1325,6 @@ p {
   object-position: center;
   background: #4b080f;
 }
-.founder-info {
-  margin-top: 28px;
-  border-top: 1px solid #c9a45c;
-  padding-top: 18px;
-}
 
 .founder-info span {
   color: #d8b65e;
@@ -1334,12 +1332,7 @@ p {
   letter-spacing: 3px;
 }
 
-.founder-info h3 {
-  color: #fff3df;
-  font-family: Georgia, serif;
-  font-size: 21px;
-  margin: 8px 0;
-}
+
 
 .founder-info p {
   color: #d8b65e;
@@ -1726,4 +1719,401 @@ p {
   .heritage-copy > p:not(.eyebrow) {
     font-size: 14px;
   }
+}
+
+/* =====================================
+   PREMIUM ANIMATIONS - SRI VAKULAMATHA
+===================================== */
+
+/* 1. HERO ENTRANCE */
+.hero-copy {
+  animation: fadeUp 1s ease both;
+}
+
+.hero-art {
+  animation: fadeIn 1.3s ease both;
+}
+
+/* 2. FOUNDER BANNER */
+.founder-banner {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(214, 168, 78, 0.4);
+  animation: fadeIn 1s ease both;
+}
+
+.founder-banner::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(255, 220, 140, 0.13),
+    transparent
+  );
+  animation: goldShimmer 5s ease-in-out infinite;
+}
+
+.founder-banner span {
+  animation: fadeUp 0.8s ease both;
+}
+
+.founder-banner strong {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 25px;
+  letter-spacing: 1px;
+  animation: fadeUp 1s ease both;
+}
+
+.founder-banner small {
+  font-family: "Cinzel", serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  animation: fadeUp 1.2s ease both;
+}
+
+/* 3. FOUNDER SIGNATURE */
+.founder-info {
+  margin-top: 35px;
+  padding: 22px 0 5px;
+  border-top: 1px solid rgba(214, 168, 78, 0.5);
+  position: relative;
+  animation: fadeUp 1s ease both;
+}
+
+.founder-info h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(23px, 2.5vw, 30px);
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  color: #fff3df;
+  margin: 0 0 9px;
+  transition: letter-spacing 0.4s ease;
+}
+
+.founder-info h3:hover {
+  letter-spacing: 1.8px;
+}
+
+.founder-info .brand-signature {
+  font-family: "Cinzel", serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: #e4c477;
+  margin: 0;
+  display: inline-block;
+  position: relative;
+}
+
+.founder-info .brand-signature::before {
+  content: "✧";
+  margin-right: 10px;
+}
+
+.founder-info .brand-signature::after {
+  content: "✧";
+  margin-left: 10px;
+}
+
+/* 4. PRODUCT CARD ANIMATIONS */
+.product-card {
+  animation: fadeUp 0.8s ease both;
+  transition: transform 0.4s ease;
+}
+
+.product-card:nth-child(2) { animation-delay: 0.1s; }
+.product-card:nth-child(3) { animation-delay: 0.2s; }
+.product-card:nth-child(4) { animation-delay: 0.3s; }
+.product-card:nth-child(5) { animation-delay: 0.1s; }
+.product-card:nth-child(6) { animation-delay: 0.2s; }
+.product-card:nth-child(7) { animation-delay: 0.3s; }
+.product-card:nth-child(8) { animation-delay: 0.4s; }
+
+.product-card:hover {
+  transform: translateY(-7px);
+}
+
+.product-image img {
+  transition: transform 0.8s cubic-bezier(.2,.7,.3,1);
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.07);
+}
+
+/* 5. BUTTON ANIMATIONS */
+.btn {
+  transition: all 0.35s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.icon-btn,
+.wish-btn {
+  transition: all 0.3s ease;
+}
+
+.icon-btn:hover,
+.wish-btn:hover {
+  transform: scale(1.12);
+}
+
+/* 6. HERITAGE IMAGE */
+.heritage-image {
+  overflow: hidden;
+}
+
+.heritage-image img {
+  transition: transform 1.2s ease;
+}
+
+.heritage-image:hover img {
+  transform: scale(1.06);
+}
+
+/* 7. QUOTE SECTION */
+.quote-band > span {
+  display: inline-block;
+  animation: gentleFloat 3s ease-in-out infinite;
+}
+
+/* 8. GOLD STAMP */
+.round-stamp {
+  animation: stampReveal 1.2s ease both;
+}
+
+.round-stamp b {
+  animation: gentleFloat 2.5s ease-in-out infinite;
+}
+
+/* 9. COMMON KEYFRAMES */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes goldShimmer {
+  0%, 65% {
+    left: -100%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes stampReveal {
+  from {
+    opacity: 0;
+    transform: rotate(-20deg) scale(0.6);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(12deg) scale(1);
+  }
+}
+
+/* 10. ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* 11. MOBILE OPTIMIZATION */
+@media (max-width: 600px) {
+  .founder-banner strong {
+    font-size: 21px;
+  }
+
+  .founder-banner small {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .founder-info h3 {
+    font-size: 24px;
+  }
+
+  .founder-info .brand-signature {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .product-card:hover {
+    transform: none;
+  }
+}
+
+/* =========================================
+   SRI VAKULAMATHA - PREMIUM BRAND TYPOGRAPHY
+========================================= */
+
+/* Founder Banner */
+.founder-banner {
+    background: #4b080f;
+    color: #fff3df;
+    text-align: center;
+    padding: 16px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(214, 168, 78, 0.4);
+}
+
+.founder-banner span {
+    color: #d8b65e;
+    font-family: "DM Sans", sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.founder-banner strong {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #fff3df;
+}
+
+.founder-banner small {
+    font-family: "Bodoni Moda", serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    color: #e8d5b0;
+}
+
+/* Founder Information */
+.founder-info {
+    width: 100%;
+    margin-top: 35px;
+    padding: 22px 0 5px;
+    border-top: 1px solid rgba(214, 168, 78, 0.5);
+    position: relative;
+}
+
+.founder-info h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(23px, 2.5vw, 30px);
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    color: #fff3df;
+    margin: 0 0 9px;
+}
+
+.founder-info .brand-signature {
+    font-family: "Bodoni Moda", serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    color: #e4c477;
+    margin: 0;
+    display: inline-block;
+}
+
+.founder-info .brand-signature::before {
+    content: "✧";
+    margin-right: 10px;
+}
+
+.founder-info .brand-signature::after {
+    content: "✧";
+    margin-left: 10px;
+}
+
+/* Founder Animation */
+.founder-banner {
+    animation: fadeIn 1s ease both;
+}
+
+.founder-banner strong {
+    animation: fadeUp 1s ease both;
+}
+
+.founder-banner small {
+    animation: fadeUp 1.2s ease both;
+}
+
+.founder-info {
+    animation: fadeUp 1s ease both;
+}
+
+/* Gold Shimmer */
+.founder-banner::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255, 220, 140, 0.13),
+        transparent
+    );
+    animation: goldShimmer 5s ease-in-out infinite;
+    pointer-events: none;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .founder-banner {
+        padding: 13px 8px;
+    }
+
+    .founder-banner strong {
+        font-size: 21px;
+    }
+
+    .founder-banner small {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .founder-info h3 {
+        font-size: 24px;
+    }
+
+    .founder-info .brand-signature {
+        font-size: 11px;
+        letter-spacing: 1.8px;
+    }
 }
