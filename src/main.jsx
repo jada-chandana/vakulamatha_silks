@@ -319,7 +319,7 @@ function App() {
       </header>
       <div className="founder-banner">
   <span>FOUNDER</span>
-  <strong>Daggubati Venkateswarulu</strong>
+  <strong>Daggubati Venkateswarlu</strong>
   <small>Sri Vakulamatha Silks</small>
 </div>
 
@@ -619,7 +619,7 @@ function App() {
             </a>
 <div className="founder-info">
   
-  <h3>Daggubati Venkateswarulu</h3>
+  <h3>Daggubati Venkateswarlu</h3>
   <p>Sri Vakulamatha Silks</p>
 </div>
           </div>
