@@ -619,7 +619,7 @@ function App() {
             </a>
 <div className="founder-info">
   
-  <h3>Daggubati Mallikarjuna</h3>
+  <h3>Daggubati Venkateswarulu</h3>
   <p>Sri Vakulamatha Silks</p>
 </div>
           </div>
@@ -653,7 +653,7 @@ function App() {
                 <small>
                   Darsi, Kurichedu Road,
                   <br />
-                  Opposite Pallevanam Park, Darsi.
+                 Coffee Break Backside,Venchar.
                 </small>
               </span>
             </div>
