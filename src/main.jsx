@@ -318,8 +318,8 @@ function App() {
         </div>
       </header>
       <div className="founder-banner">
-  <span>FOUNDED BY</span>
-  <strong>Daggubati Mallikarjuna</strong>
+  <span>FOUNDER</span>
+  <strong>Daggubati Venkateswarulu</strong>
   <small>Sri Vakulamatha Silks</small>
 </div>
 
