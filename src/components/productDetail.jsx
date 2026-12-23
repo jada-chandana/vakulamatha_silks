@@ -7,7 +7,7 @@ import {
   Truck,
   ShieldCheck,
 } from "lucide-react";
-import "./ProductDetails.css";
+import "./productDetails.css";
 
 const money = (n) =>
   "₹" + Number(n || 0).toLocaleString("en-IN");

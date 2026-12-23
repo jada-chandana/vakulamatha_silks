@@ -7,7 +7,7 @@ import {
   ArrowLeft,
   ShoppingCart,
 } from "lucide-react";
-import "./Wishlist.css";
+import "./wishlist.css";
 
 const money = (n) =>
   "₹" + Number(n || 0).toLocaleString("en-IN");

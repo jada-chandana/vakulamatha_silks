@@ -1,6 +1,6 @@
 
 import React from "react";
-import "./CartDrawer.css";
+import "./cartDrawer.css";
 
 const CartDrawer = ({
   drawer,
