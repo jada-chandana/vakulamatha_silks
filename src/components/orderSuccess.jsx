@@ -8,7 +8,7 @@ import {
   CreditCard,
   ShoppingBag,
 } from "lucide-react";
-import "./OrderSuccess.css";
+import "./orderSuccess.css";
 
 const money = (n) =>
   "₹" + Number(n || 0).toLocaleString("en-IN");

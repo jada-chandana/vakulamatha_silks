@@ -1,7 +1,7 @@
 
 import React, { useState } from "react";
 import { ArrowLeft, ShieldCheck, Truck } from "lucide-react";
-import "./Checkout.css";
+import "./checkout.css";
 
 const money = (n) =>
   "₹" + Number(n || 0).toLocaleString("en-IN");
