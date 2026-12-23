@@ -29,8 +29,7 @@ import CartDrawer from "./components/cartdrawer";
 import Wishlist from "./components/wishlist";
 import ProductDetails from "./components/productDetail";
 import CollectionSlider from "./components/collectionSliders";
-import Login from "../src/components/login";
-import Signup from "../src/components/signup";
+
 // ==========================================
 // PRODUCTS
 // ==========================================
@@ -317,26 +316,8 @@ useEffect(() => {
   return () => clearInterval(interval);
 }, [activeCollectionSlide]);
 
-// ==========================================
-// LOGIN / SIGNUP
-// ==========================================
 
-const handleAuthSuccess = (userData) => {
-  setUser(userData);
-  setPage("home");
-  showNotice(`Welcome, ${userData.name}!`);
-  window.scrollTo({ top: 0, behavior: "smooth" });
-};
 
-const handleLogout = () => {
-  sessionStorage.removeItem("token");
-  sessionStorage.removeItem("user");
-
-  setUser(null);
-  setPage("home");
-
-  showNotice("Logged out successfully");
-};
   // ==========================================
   // FILTER AND SEARCH PRODUCTS
   // ==========================================
@@ -607,33 +588,7 @@ const handleViewCollection = (collectionName) => {
       behavior: "smooth",
     });
   };
-// ==========================================
-// LOGIN PAGE
-// ==========================================
 
-if (page === "login") {
-  return (
-    <Login
-      onLoginSuccess={handleAuthSuccess}
-      onSignupClick={() => setPage("signup")}
-      onBack={() => setPage("home")}
-    />
-  );
-}
-
-// ==========================================
-// SIGNUP PAGE
-// ==========================================
-
-if (page === "signup") {
-  return (
-    <Signup
-      onSignupSuccess={handleAuthSuccess}
-      onLoginClick={() => setPage("login")}
-      onBack={() => setPage("home")}
-    />
-  );
-}
   // ==========================================
   // PRODUCT DETAILS PAGE
   // ==========================================
@@ -780,23 +735,7 @@ if (page === "signup") {
           </label>
 {/* HEADER ACCOUNT */}
 
-<button
-  className="icon-btn"
-  aria-label={user ? "Logout" : "My Account"}
-  title={user ? `Logout (${user.name})` : "My Account"}
-  onClick={() => {
-    if (user) {
-      handleLogout();
-    } else {
-      setPage("login");
-      setDrawer("");
-      setMobileMenu(false);
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-  }}
->
-  {user ? <LogOut /> : <UserRound />}
-</button>
+
           {/* HEADER WISHLIST */}
 
           <button
@@ -1374,7 +1313,7 @@ if (page === "signup") {
           <Instagram />
         </a>
 
-        <a href="#" aria-label="LinkedIn">in</a>
+      
       </div>
     </div>
 
